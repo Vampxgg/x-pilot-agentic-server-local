@@ -1,0 +1,29 @@
+<<<<<<< HEAD
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+agents/*/memory/*.md
+!agents/*/memory/MEMORY.md
+!agents/_template/memory/MEMORY.md
+=======
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+>>>>>>> 63587da4ba9fd9b33f03a3c9f1f65e1dc6bf8e9f

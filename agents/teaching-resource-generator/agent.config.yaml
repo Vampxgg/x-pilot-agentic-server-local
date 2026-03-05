@@ -1,0 +1,28 @@
+model: google/gemini-3.1-pro-preview
+workerModel: google/gemini-3-flash-preview
+fallbackModels:
+  - google/gemini-3-flash-preview
+maxConcurrency: 8
+allowedTools:
+  - knowledge_search
+  - http_request
+  - file_read
+  - file_write
+  - file_list
+  - spawn_sub_agent
+  - spawn_parallel_agents
+  - workspace_write
+  - workspace_read
+  - workspace_list
+  - image_generate
+heartbeat:
+  enabled: true
+  intervalMs: 1800000
+evolution:
+  enabled: true
+  requireApproval: true
+timeout: 600000
+metadata:
+  domain: teaching-resource
+  outputFormat: markdown
+  imageModel: google/gemini-3-pro-image-preview
